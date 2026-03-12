@@ -1,9 +1,12 @@
 {
-  "name": "svelte5-mcp-server",
+  "name": "@iflow-mcp/studentofjs-svelte5-mcp",
   "version": "1.0.0",
   "description": "MCP server for Svelte 5 frontend development with curated knowledge and examples",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "iflow-mcp_studentofjs-svelte5-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
